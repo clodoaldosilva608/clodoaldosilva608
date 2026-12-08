@@ -26,10 +26,10 @@ Construo plataformas digitais para transformar operação manual em produto: sis
 | --- | --- |
 | FarmaZap | SaaS multi-tenant para farmácias: catálogo, estoque, vendas, CRM e WhatsApp |
 | Projeto Orion | Plataforma integrada ao ecossistema ClientFlow |
-| [OpenBot](https://github.com/clodoaldosilva608/openbot) | Painel pessoal com serviços, agentes de IA e leads |
-| [Pegadinhas dos Concursos](https://github.com/clodoaldosilva608/pegadinhasdosconcursos) | IA para ajudar concurseiros a identificar pegadinhas de banca |
-| [OpenGym](https://github.com/clodoaldosilva608/opengym) | PWA de treino e peso por assinatura, com Pix/Mercado Pago e painel admin |
-| [Brito Delivery](https://github.com/clodoaldosilva608/brito-delivery) | Marketplace de delivery multi-loja com mapa e tempo real |
+| OpenBot | Painel pessoal com serviços, agentes de IA e leads |
+| Pegadinhas dos Concursos | IA para ajudar concurseiros a identificar pegadinhas de banca |
+| OpenGym | PWA de treino e peso por assinatura, com Pix/Mercado Pago e painel admin |
+| Brito Delivery | Marketplace de delivery multi-loja com mapa e tempo real |
 
 ## Stack principal
 
