@@ -1,61 +1,32 @@
-<div align="center">
-
 # Clodoaldo Silva
 
-### Produtos web, SaaS, automação e IA aplicada a negócios
+Construo aplicações web que vão para o ar: SaaS B2B, apps de consumo, ferramentas
+de produtividade, educação, saúde e finanças. São 65 apps no portfólio, entre
+lançados, beta e conceitos, além de sites demo por nicho e experiências 3D.
 
-Construo plataformas digitais para transformar operação manual em produto: sistemas para farmácias, CRM, atendimento por WhatsApp, automações com IA e experiências web profissionais.
+**Portfólio completo:** https://clodoaldo.vercel.app
 
-[![Site](https://img.shields.io/badge/Site-clodoaldo.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://clodoaldo.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-clodoaldosilva608-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/clodoaldosilva608)
+> I build and ship web applications — B2B SaaS, consumer apps and tools for
+> education, health, finance and productivity. Full portfolio at
+> https://clodoaldo.vercel.app
 
-</div>
+## Em destaque
 
----
+- **Diário da Riqueza** — metas, orçamento, estudos e hábitos em app local-first,
+  gratuito e offline. Código aberto (MIT):
+  https://github.com/clodoaldosilva608/diario-da-riqueza-public
+- Os próximos espelhos públicos (Calculadora Trabalhista Brasil, EduKids, openGym
+  e os demais lançados) entram aqui conforme forem publicados.
 
-## O que eu construo
+## Áreas
 
-- **SaaS e sistemas de gestão** para nichos específicos, com multi-tenant, permissões, relatórios e fluxos operacionais.
-- **Automação comercial** com WhatsApp, CRM, prospecção, atendimento e integrações.
-- **Produtos com IA** para atendimento, conteúdo, análise, produtividade e apoio à decisão.
-- **Sites e plataformas profissionais** para apresentação, vendas, captação e operação digital.
+B2B e compliance · Saúde e farmácia · Educação e infantil · Produtividade ·
+Finanças e jurídico · Autoconhecimento e IA · Comunidade e social ·
+E-commerce e lifestyle
 
-## Projetos em destaque
+## Contribuir e propostas
 
-| Projeto | Foco |
-| --- | --- |
-| FarmaZap | SaaS multi-tenant para farmácias: catálogo, estoque, vendas, CRM e WhatsApp |
-| Projeto Orion | Plataforma integrada ao ecossistema ClientFlow |
-| OpenBot | Painel pessoal com serviços, agentes de IA e leads |
-| Pegadinhas dos Concursos | IA para ajudar concurseiros a identificar pegadinhas de banca |
-| OpenGym | PWA de treino e peso por assinatura, com Pix/Mercado Pago e painel admin |
-| Brito Delivery | Marketplace de delivery multi-loja com mapa e tempo real |
-
-## Stack principal
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-## Áreas de atuação
-
-`SaaS` · `CRM` · `WhatsApp Business` · `Automação` · `IA aplicada` · `Dashboards` · `E-commerce` · `Educação` · `Produtos digitais`
-
-## Contato e vitrine
-
-- Site profissional: [clodoaldo.vercel.app](https://clodoaldo.vercel.app)
-- GitHub: [github.com/clodoaldosilva608](https://github.com/clodoaldosilva608)
-
----
-
-<div align="center">
-
-**Construindo produtos digitais com foco em operação real, automação e resultado.**
-
-</div>
+- Repositórios MIT aceitam contribuição com DCO; os proprietários (source-available)
+  trazem o termo de contribuição no próprio repo.
+- Bugs e ideias: use as Issues e Discussions de cada repositório.
+- Propostas comerciais sobre qualquer aplicação: pelo site do portfólio.
